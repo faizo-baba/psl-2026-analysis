@@ -280,39 +280,25 @@ Teams **chasing targets won 52.3% of matches**, indicating a slightly chase-frie
 
 ---
 
-# 📷 Dashboard Preview
+## 📊 Dashboard Preview
 
-```md
-# 📷 Dashboard Preview
+<p align="center">
+  <img src="./images/1.png" width="30%" />
+  <img src="./images/2.png" width="30%" />
+  <img src="./images/3.png" width="30%" />
+</p>
 
-## Tournament Overview
-![Tournament Overview](images/1.png)
+<p align="center">
+  <img src="./images/4.png" width="30%" />
+  <img src="./images/5.png" width="30%" />
+  <img src="./images/6.png" width="30%" />
+</p>
 
-## Timeline & Distributions
-![Timeline & Distributions](images/2.png)
-
-## Team Performance Radar
-![Team Performance Radar](images/3.png)
-
-## Venue & Box Plot Analysis
-![Venue & Box Plot Analysis](images/4.png)
-
-## Player Impact Analysis
-![Player Impact Analysis](images/5.png)
-
-## Auction Value Metrics
-![Auction Value Metrics](images/6.png)
-
-## Match Insights
-![Match Insights](images/7.png)
-
-## Bowling Leaderboards
-![Bowling Leaderboards](images/8.png)
-
-## Final Match Breakdown
-![Final Match Breakdown](images/9.png)
-```
-
+<p align="center">
+  <img src="./images/7.png" width="30%" />
+  <img src="./images/8.png" width="30%" />
+  <img src="./images/9.png" width="30%" />
+</p>
 
 # 🛠️ Tech Stack
 
