@@ -1,0 +1,45 @@
+match_id,date,team1,team2,venue,toss_winner,toss_decision,team1_score,team1_wickets,team1_overs,team2_score,team2_wickets,team2_overs,result,winner,win_margin,win_type,player_of_match,stage,batting_first,batting_second
+1,2026-03-26,MS,KRK,Lahore,MS,field,222,6,12.0,215,7,20.0,Multan Sultans won by 4 wickets,MS,4,wickets,Chris Jordan,group,KRK,MS
+2,2026-03-26,ISU,MS,Lahore,ISU,field,207,5,20.0,225,7,20.0,Multan Sultans won by 18 runs,MS,18,runs,David Willey,group,MS,ISU
+3,2026-03-27,HHK,QTG,Lahore,HHK,field,207,5,20.0,225,3,20.0,Quetta Gladiators won by 18 runs,QTG,18,runs,Rilee Rossouw,group,QTG,HHK
+4,2026-03-28,PZ,HHK,Lahore,PZ,bat,215,6,20.0,220,7,14.0,Hyderabad Kingsmen won by 3 wickets,HHK,3,wickets,Azam Khan,group,PZ,HHK
+5,2026-03-29,QTG,LHQ,Lahore,LHQ,field,215,6,20.0,217,3,17.2,Lahore Qalandars won by 7 wickets,LHQ,7,wickets,Abdullah Shafique,group,QTG,LHQ
+6,2026-03-30,PZ,MS,Lahore,MS,field,221,9,20.0,215,3,20.0,Peshawar Zalmi won by 6 runs,PZ,6,runs,Babar Azam,group,PZ,MS
+7,2026-03-31,PZ,QTG,Lahore,QTG,field,225,5,20.0,222,10,18.3,Peshawar Zalmi won by 3 runs,PZ,3,runs,Kusal Mendis,group,PZ,QTG
+8,2026-04-01,PZ,LHQ,Lahore,PZ,bat,215,4,20.0,216,3,16.4,Lahore Qalandars won by 7 wickets,LHQ,7,wickets,Zaman Qureshi,group,PZ,LHQ
+9,2026-04-02,HHK,ISU,Lahore,ISU,field,225,3,20.0,204,4,20.0,Hyderabad Kingsmen won by 21 runs,HHK,21,runs,Faheem Ashraf,group,HHK,ISU
+10,2026-04-02,HHK,MS,Lahore,MS,field,225,6,20.0,215,4,20.0,Hyderabad Kingsmen won by 10 runs,HHK,10,runs,H Khan,group,HHK,MS
+11,2026-04-03,RWP,KRK,Lahore,KRK,bat,187,2,20.0,225,3,20.0,Karachi Kings won by 38 runs,KRK,38,runs,Tim Seifert,group,KRK,RWP
+12,2026-04-04,HHK,LHQ,Lahore,LHQ,field,215,1,20.0,220,7,12.1,Lahore Qalandars won by 3 wickets,LHQ,3,wickets,Haris Rauf,group,HHK,LHQ
+13,2026-04-05,QTG,RWP,Lahore,QTG,bat,215,4,20.0,222,4,15.4,Rawalpindiz won by 6 wickets,RWP,6,wickets,Mohammad Hasnain,group,QTG,RWP
+14,2026-04-06,ISU,QTG,Lahore,ISU,bat,225,4,20.0,194,2,20.0,Islamabad United won by 31 runs,ISU,31,runs,Colin Munro,group,ISU,QTG
+15,2026-04-07,ISU,LHQ,Lahore,LHQ,field,225,8,20.0,214,6,20.0,Islamabad United won by 11 runs,ISU,11,runs,Imad Wasim,group,ISU,LHQ
+16,2026-04-08,PZ,RWP,Rawalpindi,RWP,bat,220,7,16.0,215,6,20.0,Peshawar Zalmi won by 3 wickets,PZ,3,wickets,Kusal Mendis,group,RWP,PZ
+17,2026-04-09,PZ,HHK,Rawalpindi,HHK,bat,221,5,13.0,215,10,20.0,Peshawar Zalmi won by 5 wickets,PZ,5,wickets,Babar Azam,group,HHK,PZ
+18,2026-04-10,PZ,RWP,Rawalpindi,PZ,field,221,7,13.4,215,4,20.0,Peshawar Zalmi won by 3 wickets,PZ,3,wickets,Babar Azam,group,RWP,PZ
+19,2026-04-10,HHK,QTG,Rawalpindi,QTG,field,225,1,20.0,220,7,20.0,Hyderabad Kingsmen won by 5 runs,HHK,5,runs,Azam Khan,group,HHK,QTG
+20,2026-04-11,QTG,KRK,Rawalpindi,QTG,field,111,4,20.0,149,10,15.1,Karachi Kings won by 38 runs,KRK,38,runs,James Vince,group,KRK,QTG
+21,2026-04-12,HHK,RWP,Rawalpindi,HHK,field,207,5,17.2,199,9,20.0,Hyderabad Kingsmen won by 5 wickets,HHK,5,wickets,H Khan,group,RWP,HHK
+22,2026-04-13,PZ,LHQ,Rawalpindi,PZ,bat,215,6,20.0,218,7,17.1,Lahore Qalandars won by 3 wickets,LHQ,3,wickets,Haris Rauf,group,PZ,LHQ
+23,2026-04-14,LHQ,KRK,Rawalpindi,LHQ,bat,185,4,20.0,148,4,20.0,Lahore Qalandars won by 37 runs,LHQ,37,runs,Sikandar Raza,group,LHQ,KRK
+24,2026-04-15,ISU,KRK,Rawalpindi,ISU,bat,215,4,20.0,222,7,17.5,Karachi Kings won by 3 wickets,KRK,3,wickets,Mohammad Nawaz,group,ISU,KRK
+25,2026-04-16,HHK,MS,Rawalpindi,MS,field,215,1,20.0,220,4,17.3,Multan Sultans won by 6 wickets,MS,6,wickets,David Willey,group,HHK,MS
+26,2026-04-17,QTG,LHQ,Rawalpindi,LHQ,field,225,5,20.0,206,3,20.0,Quetta Gladiators won by 19 runs,QTG,19,runs,Mohammad Wasim Jr,group,QTG,LHQ
+27,2026-04-17,QTG,MS,Faisalabad,MS,field,225,5,20.0,206,9,20.0,Quetta Gladiators won by 19 runs,QTG,19,runs,Saud Shakeel,group,QTG,MS
+28,2026-04-18,KRK,MS,Faisalabad,MS,field,215,6,20.0,220,4,16.3,Multan Sultans won by 6 wickets,MS,6,wickets,Iftikhar Ahmed,group,KRK,MS
+29,2026-04-19,HHK,KRK,Faisalabad,KRK,bat,220,4,15.3,215,8,20.0,Hyderabad Kingsmen won by 6 wickets,HHK,6,wickets,Faheem Ashraf,group,KRK,HHK
+30,2026-04-20,LHQ,RWP,Faisalabad,RWP,bat,219,5,15.1,215,6,20.0,Lahore Qalandars won by 5 wickets,LHQ,5,wickets,Abdullah Shafique,group,RWP,LHQ
+31,2026-04-21,MS,RWP,Faisalabad,MS,field,218,6,19.1,215,1,20.0,Multan Sultans won by 4 wickets,MS,4,wickets,Shoaib Farhan,group,RWP,MS
+32,2026-04-22,ISU,QTG,Faisalabad,ISU,field,191,8,20.0,225,6,20.0,Quetta Gladiators won by 34 runs,QTG,34,runs,Abrar Ahmed,group,QTG,ISU
+33,2026-04-23,PZ,KRK,Faisalabad,PZ,bat,225,4,20.0,214,5,20.0,Peshawar Zalmi won by 11 runs,PZ,11,runs,Babar Azam,group,PZ,KRK
+34,2026-04-24,ISU,RWP,Karachi,RWP,bat,187,10,19.5,212,3,20.0,Rawalpindiz won by 25 runs,RWP,25,runs,Mohammad Hafeez,group,RWP,ISU
+35,2026-04-25,ISU,RWP,Karachi,ISU,bat,216,9,20.0,188,6,20.0,Islamabad United won by 28 runs,ISU,28,runs,Agha Salman,group,ISU,RWP
+36,2026-04-25,LHQ,MS,Karachi,MS,bat,209,8,20.0,225,5,20.0,Multan Sultans won by 16 runs,MS,16,runs,David Willey,group,MS,LHQ
+37,2026-04-26,LHQ,KRK,Karachi,KRK,bat,222,3,15.1,215,5,20.0,Lahore Qalandars won by 7 wickets,LHQ,7,wickets,Sikandar Raza,group,KRK,LHQ
+38,2026-04-27,PZ,ISU,Karachi,ISU,field,193,7,20.0,201,3,14.2,Islamabad United won by 7 wickets,ISU,7,wickets,Agha Salman,group,PZ,ISU
+39,2026-04-28,PZ,ISU,Karachi,PZ,field,216,3,20.0,225,8,20.0,Islamabad United won by 9 runs,ISU,9,runs,Agha Salman,group,ISU,PZ
+40,2026-04-29,KRK,RWP,Multan,KRK,bat,215,4,20.0,220,6,11.2,Rawalpindiz won by 4 wickets,RWP,4,wickets,Mohammad Hasnain,group,KRK,RWP
+41,2026-04-30,PZ,HHK,Lahore,PZ,field,222,3,13.5,215,10,18.4,Peshawar Zalmi won by 7 wickets,PZ,7,wickets,Babar Azam,qualifier,HHK,PZ
+42,2026-05-01,ISU,QTG,Rawalpindi,QTG,field,225,5,20.0,199,5,20.0,Islamabad United won by 26 runs,ISU,26,runs,Imad Wasim,eliminator,ISU,QTG
+43,2026-05-02,HHK,ISU,Karachi,ISU,bat,214,4,13.3,211,6,20.0,Hyderabad Kingsmen won by 6 wickets,HHK,6,wickets,Faheem Ashraf,eliminator,ISU,HHK
+44,2026-05-03,PZ,HHK,Lahore,PZ,bat,177,5,17.0,176,8,20.0,Peshawar Zalmi won by 5 wickets,PZ,5,wickets,Babar Azam,final,HHK,PZ

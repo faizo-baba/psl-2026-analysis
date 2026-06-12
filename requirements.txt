@@ -1,0 +1,14 @@
+pandas
+numpy
+streamlit
+plotly
+scipy
+scikit-learn
+beautifulsoup4
+requests
+openpyxl
+pytest
+faker
+matplotlib
+seaborn
+lxml

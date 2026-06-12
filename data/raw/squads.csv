@@ -1,0 +1,89 @@
+player_id,player,team,team_name,role,nationality,batting_bowling_style,squad_status,is_overseas,is_captain
+1,Babar Azam,PZ,Peshawar Zalmi,Batter,Pakistan,RHB,Captain,False,True
+2,Kusal Mendis,PZ,Peshawar Zalmi,WK-Batter,Sri Lanka,RHB,Overseas,True,False
+3,Saim Ayub,PZ,Peshawar Zalmi,All-rounder,Pakistan,LHB,Local,False,False
+4,Tom Kohler-Cadmore,PZ,Peshawar Zalmi,Batter,England,RHB,Overseas,True,False
+5,Mohammad Haris,PZ,Peshawar Zalmi,WK-Batter,Pakistan,RHB,Local,False,False
+6,Aamer Jamal,PZ,Peshawar Zalmi,All-rounder,Pakistan,RHB/RFM,Local,False,False
+7,Sufiyan Muqeem,PZ,Peshawar Zalmi,Bowler,Pakistan,LHB/LAS,Player of Series,False,False
+8,Nahid Rana,PZ,Peshawar Zalmi,Bowler,Bangladesh,RHB/RF,Overseas,True,False
+9,Luke Wood,PZ,Peshawar Zalmi,Bowler,England,RHB/LFM,Overseas,True,False
+10,Arif Yaqoob,PZ,Peshawar Zalmi,Bowler,Pakistan,RHB/LB,Local,False,False
+11,Mehrab Ali,PZ,Peshawar Zalmi,Emerging,Pakistan,RHB/RM,Emerging,False,False
+12,Marnus Labuschagne,HHK,Hyderabad Kingsmen,Batter,Australia,RHB,Captain,True,True
+13,H Khan,HHK,Hyderabad Kingsmen,Batter,Pakistan,RHB,Best SR,False,False
+14,Dawid Malan,HHK,Hyderabad Kingsmen,Batter,England,LHB,Overseas,True,False
+15,Azam Khan,HHK,Hyderabad Kingsmen,WK-Batter,Pakistan,RHB,Local,False,False
+16,Faheem Ashraf,HHK,Hyderabad Kingsmen,All-rounder,Pakistan,LHB/RFM,Local,False,False
+17,Usama Mir,HHK,Hyderabad Kingsmen,Bowler,Pakistan,RHB/LB,Local,False,False
+18,Blessing Muzarabani,HHK,Hyderabad Kingsmen,Bowler,Zimbabwe,RHB/RF,Overseas,True,False
+19,Zaman Khan,HHK,Hyderabad Kingsmen,Bowler,Pakistan,RHB/RFM,Local,False,False
+20,Qasim Akram,HHK,Hyderabad Kingsmen,All-rounder,Pakistan,RHB/OB,Local,False,False
+21,Sajjad Ali,HHK,Hyderabad Kingsmen,Emerging,Pakistan,LHB/SLA,Emerging,False,False
+22,Haider Ali,HHK,Hyderabad Kingsmen,Batter,Pakistan,RHB,Local,False,False
+23,Shadab Khan,ISU,Islamabad United,All-rounder,Pakistan,RHB/LB,Captain,False,True
+24,Colin Munro,ISU,Islamabad United,Batter,New Zealand,LHB,Overseas,True,False
+25,Alex Hales,ISU,Islamabad United,Batter,England,RHB,Overseas,True,False
+26,Agha Salman,ISU,Islamabad United,All-rounder,Pakistan,RHB/OB,Local,False,False
+27,Imad Wasim,ISU,Islamabad United,All-rounder,Pakistan,LHB/SLA,Local,False,False
+28,Azam Tariq,ISU,Islamabad United,WK-Batter,Pakistan,RHB,Local,False,False
+29,Hunain Shah,ISU,Islamabad United,Bowler,Pakistan,RHB/RFM,Local,False,False
+30,Tymal Mills,ISU,Islamabad United,Bowler,England,RHB/LF,Overseas,True,False
+31,Naseer Malik,ISU,Islamabad United,Emerging,Pakistan,RHB/OB,Emerging,False,False
+32,Rumman Raees,ISU,Islamabad United,Bowler,Pakistan,RHB/LFM,Local,False,False
+33,Haider Hassan,ISU,Islamabad United,Batter,Pakistan,LHB,Emerging,False,False
+34,Rilee Rossouw,QTG,Quetta Gladiators,Batter,South Africa,LHB,Captain,True,True
+35,Saud Shakeel,QTG,Quetta Gladiators,Batter,Pakistan,LHB,Local,False,False
+36,Jason Roy,QTG,Quetta Gladiators,Batter,England,RHB,Overseas,True,False
+37,Sarfaraz Ahmed,QTG,Quetta Gladiators,WK-Batter,Pakistan,RHB,Local,False,False
+38,Mohammad Amir,QTG,Quetta Gladiators,Bowler,Pakistan,LHB/LFM,Local,False,False
+39,Abrar Ahmed,QTG,Quetta Gladiators,Bowler,Pakistan,RHB/LB,Local,False,False
+40,Mohammad Wasim Jr,QTG,Quetta Gladiators,Bowler,Pakistan,RHB/RFM,Local,False,False
+41,Wanindu Hasaranga,QTG,Quetta Gladiators,All-rounder,Sri Lanka,RHB/LB,Overseas,True,False
+42,Akeal Hosein,QTG,Quetta Gladiators,Bowler,West Indies,LHB/SLA,Overseas,True,False
+43,Khawaja Nafay,QTG,Quetta Gladiators,Batter,Pakistan,RHB,Emerging,False,False
+44,Usman Tariq,QTG,Quetta Gladiators,Bowler,Pakistan,RHB/OB,Emerging,False,False
+45,Shaheen Afridi,LHQ,Lahore Qalandars,Bowler,Pakistan,LHB/LF,Captain,False,True
+46,Fakhar Zaman,LHQ,Lahore Qalandars,Batter,Pakistan,LHB,Local,False,False
+47,Rassie van der Dussen,LHQ,Lahore Qalandars,Batter,South Africa,RHB,Overseas,True,False
+48,Sikandar Raza,LHQ,Lahore Qalandars,All-rounder,Zimbabwe,RHB/OB,Overseas,True,False
+49,Haris Rauf,LHQ,Lahore Qalandars,Bowler,Pakistan,RHB/RF,Local,False,False
+50,Zaman Qureshi,LHQ,Lahore Qalandars,WK-Batter,Pakistan,RHB,Local,False,False
+51,Abdullah Shafique,LHQ,Lahore Qalandars,Batter,Pakistan,RHB,Local,False,False
+52,David Wiese,LHQ,Lahore Qalandars,All-rounder,Namibia,RHB/RFM,Overseas,True,False
+53,Jahandad Khan,LHQ,Lahore Qalandars,All-rounder,Pakistan,LHB/LFM,Emerging,False,False
+54,Tahir Baig,LHQ,Lahore Qalandars,Batter,Pakistan,RHB,Emerging,False,False
+55,Rashid Khan,LHQ,Lahore Qalandars,Bowler,Afghanistan,RHB/LB,Overseas,True,False
+56,Shan Masood,KRK,Karachi Kings,Batter,Pakistan,LHB,Captain,False,True
+57,James Vince,KRK,Karachi Kings,Batter,England,RHB,Overseas,True,False
+58,Tim Seifert,KRK,Karachi Kings,WK-Batter,New Zealand,RHB,Overseas,True,False
+59,Shoaib Malik,KRK,Karachi Kings,All-rounder,Pakistan,RHB/OB,Local,False,False
+60,Hasan Ali,KRK,Karachi Kings,Bowler,Pakistan,RHB/RFM,Local,False,False
+61,Mohammad Nawaz,KRK,Karachi Kings,All-rounder,Pakistan,LHB/SLA,Local,False,False
+62,Mir Hamza,KRK,Karachi Kings,Bowler,Pakistan,LHB/LFM,Local,False,False
+63,Anwar Ali,KRK,Karachi Kings,All-rounder,Pakistan,RHB/RFM,Local,False,False
+64,Irfan Khan,KRK,Karachi Kings,Batter,Pakistan,RHB,Emerging,False,False
+65,Arafat Minhas,KRK,Karachi Kings,All-rounder,Pakistan,LHB/SLA,Emerging,False,False
+66,Tabraiz Shamsi,KRK,Karachi Kings,Bowler,South Africa,RHB/LAS,Overseas,True,False
+67,Mohammad Rizwan MS,MS,Multan Sultans,WK-Batter,Pakistan,RHB,Senior,False,False
+68,Shoaib Farhan,MS,Multan Sultans,Batter,Pakistan,RHB,Most Sixes,False,False
+69,Iftikhar Ahmed,MS,Multan Sultans,All-rounder,Pakistan,RHB/OB,Local,False,False
+70,Usman Khan,MS,Multan Sultans,WK-Batter,Pakistan,RHB,Local,False,False
+71,Chris Jordan,MS,Multan Sultans,Bowler,England,RHB/RFM,Overseas,True,False
+72,David Willey,MS,Multan Sultans,All-rounder,England,LHB/LFM,Overseas,True,False
+73,Usama Khan,MS,Multan Sultans,Emerging,Pakistan,RHB/LB,Emerging,False,False
+74,Abbas Afridi,MS,Multan Sultans,Bowler,Pakistan,RHB/RFM,Local,False,False
+75,Khushdil Shah,MS,Multan Sultans,All-rounder,Pakistan,LHB/SLA,Local,False,False
+76,Reeza Hendricks,MS,Multan Sultans,Batter,South Africa,RHB,Overseas,True,False
+77,Faisal Akram,MS,Multan Sultans,Bowler,Pakistan,LHB/LAS,Emerging,False,False
+78,Mohammad Rizwan,RWP,Rawalpindiz,WK-Batter,Pakistan,RHB,Captain,False,True
+79,Naseem Shah,RWP,Rawalpindiz,Bowler,Pakistan,RHB/RF,Marquee,False,False
+80,Finn Allen,RWP,Rawalpindiz,Batter,New Zealand,RHB,Overseas,True,False
+81,Kamran Ghulam,RWP,Rawalpindiz,Batter,Pakistan,RHB,Local,False,False
+82,Mohammad Hafeez,RWP,Rawalpindiz,All-rounder,Pakistan,RHB/OB,Local,False,False
+83,Mohammad Hasnain,RWP,Rawalpindiz,Bowler,Pakistan,RHB/RF,Local,False,False
+84,Daniel Sams,RWP,Rawalpindiz,All-rounder,Australia,RHB/LFM,Overseas,True,False
+85,Mehrab Khan,RWP,Rawalpindiz,Emerging,Pakistan,RHB/RM,Emerging,False,False
+86,Aamir Khan,RWP,Rawalpindiz,Bowler,Pakistan,RHB/RFM,Emerging,False,False
+87,Ben Duckett,RWP,Rawalpindiz,Batter,England,LHB,Overseas,True,False
+88,Yasir Shah,RWP,Rawalpindiz,Bowler,Pakistan,RHB/LB,Local,False,False
