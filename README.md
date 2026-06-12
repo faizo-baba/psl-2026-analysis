@@ -286,31 +286,31 @@ Teams **chasing targets won 52.3% of matches**, indicating a slightly chase-frie
 # 📷 Dashboard Preview
 
 ## Tournament Overview
-![Tournament Overview](images/1.png)
+![Tournament Overview](images/1.PNG)
 
 ## Timeline & Distributions
-![Timeline & Distributions](images/2.png)
+![Timeline & Distributions](images/2.PNG)
 
 ## Team Performance Radar
-![Team Performance Radar](images/3.png)
+![Team Performance Radar](images/3.PNG)
 
 ## Venue & Box Plot Analysis
-![Venue & Box Plot Analysis](images/4.png)
+![Venue & Box Plot Analysis](images/4.PNG)
 
 ## Player Impact Analysis
-![Player Impact Analysis](images/5.png)
+![Player Impact Analysis](images/5.PNG)
 
 ## Auction Value Metrics
-![Auction Value Metrics](images/6.png)
+![Auction Value Metrics](images/6.PNG)
 
 ## Match Insights
-![Match Insights](images/7.png)
+![Match Insights](images/7.PNG)
 
 ## Bowling Leaderboards
-![Bowling Leaderboards](images/8.png)
+![Bowling Leaderboards](images/8.PNG)
 
 ## Final Match Breakdown
-![Final Match Breakdown](images/9.png)
+![Final Match Breakdown](images/9.PNG)
 ```
 
 
